@@ -1,1 +1,20 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+
+  --unah-blue:  #003b71;  /* C:100 M:72 Y:0 K:38 */
+  --unah-yellow: #ffb81c; /* C:0 M:30 Y:100 K:0 */
+  --unah-olive: #918f6f;  /* C:50 M:40 Y:65 K:0 */
+
+  --unah-bg: #f5f7fb;
+  --unah-text: #1f2933;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--unah-bg);
+  color: var(--unah-text);
+}

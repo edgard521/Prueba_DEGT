@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "username": "estudiante1",
+    "password": "12345",
+    "nombre": "Samir Lanza",
+    "rol": "estudiante"
+  },
+  {
+    "id": 2,
+    "username": "coordinador",
+    "password": "admin123",
+    "nombre": "Coordinación de Pasantías",
+    "rol": "coordinador"
+  }
+]

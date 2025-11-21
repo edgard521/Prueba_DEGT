@@ -1,0 +1,97 @@
+<div class="dashboard-container">
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="topbar-unah">
+      <img src="logo-unah-white.png" alt="UNAH" />
+      <span>UNAH</span>
+    </div>
+      <span class="topbar-logo">DEGT </span>
+      <span class="topbar-system">SISTEMA DE PASANTÍAS</span>
+    </div>
+
+    <div class="topbar-right">
+      <div class="topbar-unah">
+      <img src="logo-unah-white.png" alt="UNAH" />
+      <span>UNAH</span>
+    </div>
+      <span class="topbar-user">estudiante1</span>
+      <button
+        class="topbar-logout"
+        type="button"
+        (click)="logout()">
+        Cerrar Sesion
+      </button>
+    </div>
+  </header>
+
+  <main class="content">
+
+    <div class="page-header">
+      <h2>Empresas aliadas</h2>
+      <p>
+        Organizaciones con convenios activos para recibir estudiantes en pasantía.
+      </p>
+    </div>
+
+    <div class="companies-grid">
+      <div class="company-card">
+        <div class="company-header">
+          <div class="company-logo">TS</div>
+          <div>
+            <h3>TecnoSoft HN</h3>
+            <p class="company-sector">Desarrollo de software</p>
+          </div>
+        </div>
+        <p class="company-detail">
+          Proyectos web, móviles y soporte a plataformas internas. Enfoque en tecnologías modernas.
+        </p>
+        <div class="company-footer">
+          <span class="badge badge-olive">3 pasantes activos</span>
+          <span class="badge">Tegucigalpa</span>
+        </div>
+      </div>
+
+      <div class="company-card">
+        <div class="company-header">
+          <div class="company-logo">DN</div>
+          <div>
+            <h3>DataNet Solutions</h3>
+            <p class="company-sector">Redes y telecomunicaciones</p>
+          </div>
+        </div>
+        <p class="company-detail">
+          Infraestructura de redes, soporte a usuarios y proyectos de seguridad perimetral.
+        </p>
+        <div class="company-footer">
+          <span class="badge badge-yellow">2 plazas disponibles</span>
+          <span class="badge">San Pedro Sula</span>
+        </div>
+      </div>
+
+      <div class="company-card">
+        <div class="company-header">
+          <div class="company-logo">IA</div>
+          <div>
+            <h3>Insight Analytics</h3>
+            <p class="company-sector">Análisis de datos</p>
+          </div>
+        </div>
+        <p class="company-detail">
+          Modelos de datos, dashboards y reportes para apoyo a la toma de decisiones.
+        </p>
+        <div class="company-footer">
+          <span class="badge badge-olive">Pasantías remotas</span>
+          <span class="badge">Convenio activo</span>
+        </div>
+      </div>
+    </div>
+<div class="bottom-actions">
+      <button class="back-button"type="button"(click)="irAlInicio()">
+        <span class="back-icon">←</span>
+        <span>Regresar al inicio</span>
+      </button>
+    </div>
+
+  </main>
+</div>

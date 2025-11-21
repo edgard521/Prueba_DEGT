@@ -1,0 +1,70 @@
+<div class="dashboard-container">
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="topbar-unah">
+      <img src="logo-unah-white.png" alt="UNAH" />
+      <span>UNAH</span>
+    </div>
+      <span class="topbar-logo">DEGT </span>
+      <span class="topbar-system">SISTEMA DE PASANTÍAS</span>
+    </div>
+
+    <div class="topbar-right">
+      <div class="topbar-unah">
+      <img src="logo-unah-white.png" alt="UNAH" />
+      <span>UNAH</span>
+    </div>
+      <span class="topbar-user">estudiante1</span>
+      <button
+        class="topbar-logout"
+        type="button"
+        (click)="logout()">
+        Cerrar Sesion
+      </button>
+    </div>
+  </header>
+  <main class="content">
+
+    <section class="page-header">
+      <h1>Mis pasantías</h1>
+      <p>Aquí puedes ver el estado de tus pasantías, horas acumuladas y tutor asignado.</p>
+    </section>
+
+    <section class="quick-links"> 
+      <div class="quick-card">
+        <h2>Mis pasantías</h2>
+        <p>Consulta tu pasantía actual, estado y tutor académico.</p>
+        <button
+          class="card-tag tag-primary"
+          type="button"
+          routerLink="/pantalla1">
+          Pasantía actual
+        </button>
+      </div>
+
+      <div class="quick-card">
+        <h2>Convocatorias</h2>
+        <p>Revisa convocatorias abiertas y requisitos para aplicar.</p>
+        <button
+          class="card-tag tag-warning"
+          type="button"
+          routerLink="/pantalla2">
+          Convocatorias activas
+        </button>
+      </div>
+
+      <div class="quick-card">
+        <h2>Empresas aliadas</h2>
+        <p>Explora empresas con convenios para realizar tu pasantía.</p>
+        <button
+          class="card-tag tag-neutral"
+          type="button"
+          routerLink="/pantalla3">
+          Red de empresas
+        </button>
+      </div>
+    </section>
+
+  </main>
+</div>

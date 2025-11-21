@@ -1,0 +1,79 @@
+<div class="dashboard-container">
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="topbar-unah">
+      <img src="logo-unah-white.png" alt="UNAH" />
+      <span>UNAH</span>
+    </div>
+      <span class="topbar-logo">DEGT </span>
+      <span class="topbar-system">SISTEMA DE PASANTÍAS</span>
+    </div>
+
+    <div class="topbar-right">
+      <div class="topbar-unah">
+      <img src="logo-unah-white.png" alt="UNAH" />
+      <span>UNAH</span>
+    </div>
+      <span class="topbar-user">estudiante1</span>
+      <button
+        class="topbar-logout"
+        type="button"
+        (click)="logout()">
+        Cerrar Sesion
+      </button>
+    </div>
+  </header>
+
+  <main class="content">
+
+    <div class="page-header">
+      <h2>Convocatorias de pasantías</h2>
+      <p>
+        Revisa las oportunidades activas y coordina con tu tutor académico antes de aplicar.
+      </p>
+    </div>
+
+    <div class="cards-grid">
+      <div class="offer-card">
+        <span class="offer-label">Nueva</span>
+        <h3>Desarrollador Frontend Junior</h3>
+        <p class="offer-company">Empresa: TecnoSoft HN</p>
+        <p class="offer-detail">Modalidad: Híbrido · Duración: 4 meses</p>
+        <div class="offer-footer">
+          <span class="badge badge-yellow">Plazo: 30 nov 2025</span>
+          <button class="btn-secondary" type="button">Ver detalle</button>
+        </div>
+      </div>
+
+      <div class="offer-card">
+        <span class="offer-label">Activa</span>
+        <h3>Asistente de Soporte y Redes</h3>
+        <p class="offer-company">Empresa: DataNet Solutions</p>
+        <p class="offer-detail">Modalidad: Presencial · Duración: 3 meses</p>
+        <div class="offer-footer">
+          <span class="badge badge-olive">Plazo: 15 dic 2025</span>
+          <button class="btn-secondary" type="button">Ver detalle</button>
+        </div>
+      </div>
+
+      <div class="offer-card">
+        <span class="offer-label">Activa</span>
+        <h3>Analista de Datos en Formación</h3>
+        <p class="offer-company">Empresa: Insight Analytics</p>
+        <p class="offer-detail">Modalidad: Remota · Duración: 5 meses</p>
+        <div class="offer-footer">
+          <span class="badge">Plazo: 10 ene 2026</span>
+          <button class="btn-secondary" type="button">Ver detalle</button>
+        </div>
+      </div>
+    </div>
+<div class="bottom-actions">
+      <button class="back-button"type="button"(click)="irAlInicio()">
+        <span class="back-icon">←</span>
+        <span>Regresar al inicio</span>
+      </button>
+    </div>
+
+  </main>
+</div>

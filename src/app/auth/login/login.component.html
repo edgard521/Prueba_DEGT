@@ -1,0 +1,85 @@
+<div class="unah-topbar">
+  <div class="unah-topbar-left">
+
+    <!-- 🔹 Logo UNAH a la izquierda -->
+    <div class="topbar-unah">
+      <img src="/logo-unah-white.png" alt="UNAH" />
+      <span>UNAH</span>
+    </div>
+
+    <!-- Texto del sistema (lo que ya tenías) -->
+    <span class="unah-logo-text">DEGT </span>
+    <span class="unah-system-name">SISTEMA DE PASANTÍAS</span>
+  </div>
+</div>
+
+<div class="login-wrapper">
+  <div class="login-card">
+     <div class="login-logo">
+      <img src="/escudo-unah.png" alt="Escudo UNAH" />
+    </div>
+    <h2>Iniciar sesión</h2>
+    <p class="login-subtitle">
+      Accede al sistema para gestionar tus pasantías, solicitudes y seguimiento.
+    </p>
+
+    <form (ngSubmit)="onLogin()">
+      <!-- Usuario -->
+      <div class="form-group">
+        <label for="username">Usuario:</label>
+        <div class="input-wrapper">
+          <span class="input-icon">
+            👤
+          </span>
+          <input
+            id="username"
+            type="text"
+            [(ngModel)]="username"
+            name="username"
+            class="input-with-icon"
+            placeholder="correo institucional o usuario"
+          />
+        </div>
+      </div>
+
+      <!-- Contraseña -->
+      <div class="form-group">
+        <label for="password">Contraseña:</label>
+        <div class="input-wrapper">
+          <span class="input-icon">
+            🔒
+          </span>
+          <input
+            id="password"
+            [type]="showPassword ? 'text' : 'password'"
+            [(ngModel)]="password"
+            name="password"
+            class="input-with-icon"
+            placeholder="********"
+          />
+          <button
+            type="button"
+            class="eye-button"
+            (click)="togglePasswordVisibility()"
+            [attr.aria-label]="showPassword ? 'Ocultar contraseña' : 'Mostrar contraseña'">
+            <span *ngIf="!showPassword">👁</span>
+            <span *ngIf="showPassword">🙈</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="login-actions">
+        <button type="submit" class="btn-primary">Ingresar al sistema</button>
+      </div>
+
+      <p *ngIf="errorMsg" class="error-msg">
+        {{ errorMsg }}
+      </p>
+
+      <a class="small-link" href="javascript:void(0)">
+        ¿Tienes problemas para iniciar sesión? Contacta a coordinación de pasantías.
+      </a>
+    </form>
+
+  </div>
+</div>

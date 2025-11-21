@@ -1,0 +1,85 @@
+<div class="dashboard-container">
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="topbar-unah">
+      <img src="logo-unah-white.png" alt="UNAH" />
+      <span>UNAH</span>
+    </div>
+      <span class="topbar-logo">DEGT </span>
+      <span class="topbar-system">SISTEMA DE PASANTÍAS</span>
+    </div>
+
+    <div class="topbar-right">
+      <div class="topbar-unah">
+      <img src="logo-unah-white.png" alt="UNAH" />
+      <span>UNAH</span>
+    </div>
+      <span class="topbar-user">estudiante1</span>
+      <button
+        class="topbar-logout"
+        type="button"
+        (click)="logout()">
+        Cerrar Sesion
+      </button>
+    </div>
+  </header>
+
+  <main class="content">
+
+    <div class="page-header">
+      <h2>Mis pasantías</h2>
+      <p>
+        Aquí puedes ver el estado de tus pasantías, horas acumuladas y tutor asignado.
+      </p>
+    </div>
+
+    <div class="cards-row">
+      <div class="summary-card primary">
+        <h3>Pasantía actual</h3>
+        <p class="summary-title">Desarrollo Frontend en Unidad de Sistemas</p>
+        <span class="badge badge-olive">En curso</span>
+      </div>
+
+      <div class="summary-card">
+        <h3>Horas acumuladas</h3>
+        <p class="summary-number">120 / 160</p>
+        <span class="badge badge-yellow">75% completado</span>
+      </div>
+
+      <div class="summary-card">
+        <h3>Tutor académico</h3>
+        <p class="summary-title">M.Sc. Mario Alvarado</p>
+        <span class="badge">DEGT</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Historial de pasantías</h3>
+
+      <div class="internship-item">
+        <div>
+          <h4>Soporte técnico • Laboratorios de informática</h4>
+          <p class="item-subtitle">Duración: 4 meses · 2023</p>
+        </div>
+        <span class="badge badge-completed">Finalizada</span>
+      </div>
+
+      <div class="internship-item">
+        <div>
+          <h4>Asistente de proyectos • Unidad de Innovación</h4>
+          <p class="item-subtitle">Duración: 3 meses · 2022</p>
+        </div>
+        <span class="badge badge-completed">Finalizada</span>
+      </div>
+    </div>
+
+    <div class="bottom-actions">
+      <button class="back-button"type="button"(click)="irAlInicio()">
+        <span class="back-icon">←</span>
+        <span>Regresar al inicio</span>
+      </button>
+    </div>
+
+  </main>
+</div>
